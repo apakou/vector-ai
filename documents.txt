@@ -1,0 +1,5 @@
+Python is a high-level programming language known for its simplicity and readability.
+Machine learning is a subset of artificial intelligence that enables computers to learn from data.
+Vector databases are specialized databases optimized for storing and querying high-dimensional vectors.
+Natural language processing helps computers understand and generate human language.
+ChromaDB is an open-source embedding database that makes it easy to build AI applications.
